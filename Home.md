@@ -10,3 +10,4 @@ original code to ensure compatibility with single length `outcome` arguments use
 - I'm not sure I'm extracting the right variances in the treatment effects extraction.
 - I haven't dug into the `auto_prior.R` code and I just added `"survival"` to either the logit or mutau if statements everywhere wherever it made the most sense to me. 
 - loo-cv and generated quantities completely unimplemented.
+- `ppd = TRUE` unimplemented.
